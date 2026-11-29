@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.13 (v0.13.13: o chão volta a aparecer no moto g52 (o shader do chão usava 18 texturas e o Mali-G52 aceita 16; agora são 11, com 9 texturas repetidas em 2 Texture2DArray; visual idêntico).).
+Versão atual: v0.13.14 (v0.13.14 (versão 135): base Radiant com grama tomando quase tudo; lajes só em pedaços gastos, poucas, da saída da base reto até o núcleo (sem anel em volta do Ancient). Resto do chão igual à v0.13.13.).
