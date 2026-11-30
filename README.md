@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.25 (Blood Rite do Bloodseeker com raio 12 m (dano, silêncio, mira e desenho do dono no mesmo raio); bots usam o raio novo.).
+Versão atual: v0.13.26 (v0.13.26 (versão 147): câmera afastada como no Dota mobile — ~50° de inclinação e ~1,5× mais longe (Blood Rite de 12 m cabe em ~0,85 da altura da tela); zoom de pinça 0,7–1,3 em volta do padrão novo.).
