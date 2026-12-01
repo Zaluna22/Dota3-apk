@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.41 (Trilhas do Radiant de volta com a cara da aba ARTE: selva com trilhas de terra estreitas entre as árvores (grama embaixo e em volta delas), lanes com lajes de pedra misturadas com terra e grama, rampas de pedra. Árvores e Dire iguais.).
+Versão atual: v0.13.42 (Trilhas do Radiant com os pixels da pintura do dono (aba ARTE): grama, terra, borda e lajes soltas da pintura; tufos da ARTE na borda das trilhas).
