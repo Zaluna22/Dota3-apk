@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.44 (v0.13.44: torres do Radiant com o modelo do dono no tamanho real do Dota 2 (3,35 m; antes 7,6 m), sem as bandeiras e tochas ao lado. Vida, dano, alcance e colisão iguais; Dire igual.).
+Versão atual: v0.13.45 (v0.13.45: torres do Radiant olhando para a frente da lane (rumo aos inimigos); T4 para a saída da base. Tamanho, posição, colisão e Dire iguais.).
