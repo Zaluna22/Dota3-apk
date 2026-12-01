@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.37 (v0.13.37: corrige analógico e zoom travados depois de morrer e renascer (dedo perdido no celular)).
+Versão atual: v0.13.38 (Analógico na direção certa em terreno alto (fonte, base, high ground): para cima não vira mais para baixo. Novo teste fixo do analógico no autotest.).
