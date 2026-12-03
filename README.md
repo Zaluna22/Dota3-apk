@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.64 (Ícones com a arte do Dota nos 12 itens de vida/mana (Magic Stick/Wand, Bottle, Soul Ring, Ring of Regen, Sage's Mask, Void Stone, Bracer, Null Talisman, Vitality Booster, Holy Locket, Mekansm) na loja, no inventário e no cartão do item sugerido.).
+Versão atual: v0.13.65 (Ícones com a arte do Dota nas 8 botas (Boots of Speed, Phase, Power Treads vermelha/verde/azul conforme Força/Agilidade/Inteligência, Tranquil, Arcane, Guardian Greaves); Holy Locket e Mekansm sem borda esticada; nomes longos cabem na loja.).
