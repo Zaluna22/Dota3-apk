@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.67 (v0.13.67: Pudge ganha a animação PU_RotStart ao ligar o Rot (curva o tronco, sobe os ombros, abre os braços com as armas para fora e sacode tronco/ombros/cabeça ~0,9 s; correndo, só sacode o tronco).).
+Versão atual: v0.13.68 (Pudge: modelo novo do dono (77 mil tri, gancho e cutelo preservados, 4 aros nas costas), animação do Desmembrar (PU_Dismember) e sangue vinho-escuro contido, sem brilho.).
