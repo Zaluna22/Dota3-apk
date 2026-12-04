@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.70 (v0.13.70: ícones com a arte do dono em 21 itens (consumíveis, Heart of Tarrasque, Boots of Speed e 14 de Ataque/Defesa) + item novo Enchanted Mango (65 de ouro, +0,4 regen de vida, +100 de mana na hora, pilha 4; bots de suporte e heróis de mana compram)).
+Versão atual: v0.13.71 (Ícones com a arte do Dota em mais 12 itens: Broadsword, Gloves of Haste, Satanic, Black King Bar e a aba Magia inteira (Blink Dagger, Force Staff, Glimmer Cape, Aether Lens, Kaya, Aghanim's Scepter, Radiance, Hurricane Pike). Agora só o Observer Ward fica sem ícone.).
