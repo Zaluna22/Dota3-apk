@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.78 (v0.13.78: rio parte 1 de 5 — rio principal com a forma e o tamanho da imagem guia do dono, mais fundo, só entre as pontas (não passa pelas lanes de cima/de baixo).).
+Versão atual: v0.13.79 (Rio parte 2 de 5 — riachos da selva com a forma e largura da imagem guia do dono (Radiant e Dire), sem ligar no rio principal.).
