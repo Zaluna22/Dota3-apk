@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.75 (Receitas como no Dota: itens grandes só montam com todas as peças; pergaminho de Receita monta sozinho; aba Básicos nova (Iron Branch, Circlet, Gauntlets, Slippers, Mantle, Belt, Band, Robe, Ring of Protection, Blades of Attack, Quarterstaff, Chainmail; ícones provisórios); Wraith Band; Bracer, Null Talisman, Magic Wand, Soul Ring, Phase/Power Treads/Tranquil com peças reais.).
+Versão atual: v0.13.76 (Radiant sem as trilhas de terra (selva, lanes e rampas): ficam só as pedras das lanes e os tufos. Feita a partir da v0.13.74: as Receitas da v0.13.75 não estão nesta versão.).
