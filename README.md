@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.85 (Sniper, 11º herói: Q Shrapnel, W Headshot, E Take Aim, R Assassinate (ícones e números provisórios)).
+Versão atual: v0.13.86 (Loja com receitas como no Dota: aba Básicos, componentes embaixo de cada item, pergaminho de receita (ícones dos básicos provisórios)).
