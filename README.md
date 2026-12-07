@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.93 (Sniper com os efeitos ORIGINAIS do Dota 2 (pack do dono) refeitos com as texturas originais: fumaça e chama no cano e explosão no impacto do tiro; poeira, anéis e estrelas da lentidão no Headshot; cápsula com rastro e chuva de estilhaços na área do Shrapnel; ícone, anel e brasas do Take Aim sobre a cabeça; mira travada, míssil com brilho, anéis e fumaça, e faíscas/sangue no impacto do Assassinate. Quantidades limitadas para celular. Efeitos/texturas © Valve (crédito no LICENSE).).
+Versão atual: v0.13.94 (v0.13.94: andar e correr do Sniper com mais vida — o pé sobe no balanço (joelho dobra, calcanhar antes da ponta), quadril quica a cada passo (pulinho com os dois pés no ar na corrida, quique leve no andar), tronco e canhão balançando com as mãos presas. Pé de apoio sem patinar (mesma velocidade).).
