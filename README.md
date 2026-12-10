@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.124 (Pudge original do Dota 2 (modelo)).
+Versão atual: v0.13.125 (Pudge original do Dota 2 completo: efeitos (gancho com corrente da ponta, Rot verde, Dismember), sons e interface originais).
