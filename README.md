@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.135 (Lion original do Dota 2 completo (herói nº 12): modelo, sapo do Hex, sons, efeitos e interface originais (retrato e ícones Earth Spike, Hex, Mana Drain, Finger of Death). Lion aparece na escolha de heróis (Inteligência) e na tela inicial.).
+Versão atual: v0.13.136 (Modo PROVAR HERÓI (Demo Hero): botão na tela HEROES, mapa demo próprio pequeno, painel DEMO (nível, recargas, mana infinita, vida, ouro, bonecos, herói inimigo de verdade parado/lutando, sair). Jogo normal sem mudança.).
