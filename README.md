@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.137 (Bex Versão atual: v0.13.136 (Modo PROVAR HERÓI (Demo Hero): botão na tela HEROES, mapa demo próprio pequeno, painel DEMO (nível, recargas, mana infinita, vida, ouro, bonecos, herói inimigo de verdade parado/lutando, sair). Jogo normal sem mudança.). Bogg original do Dota 2 (herói nº 128): modelo, kit completo (Loucura, Cosmic Horrors, Eldritch Grasp, Shriek, Howling Mass + Engorge), sons, efeitos e interface; também no Provar Herói).
+Versão atual: v0.13.138 (v0.13.138 (259): escadas originais do Dota 2 (peças stairs_jrny_radiant) em 16 escadas: Radiant 1,3,5,6,7,8,19,21,22,24 e Dire 2,11,12,13,14,17 (inclui as duas do meio). Relevo, rio e caminhos iguais.).
