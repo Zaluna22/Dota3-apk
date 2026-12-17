@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.147 (Itens completos: os 104 itens novos agora têm todos os ativos funcionando (código dos 83 que faltavam), com efeitos e sons originais; loja com 17 abas e ícones novos; torres com domo de alcance e projétil teleguiado; árvore de talentos (v0.13.146).).
+Versão atual: v0.13.148 (Efeitos dos itens refeitos: sem quadrados pixelados (folhas de quadros animadas, fundo transparente, bordas suaves, mipmaps). Torres atiram bola de fogo: laranja no Dire, azul no Radiant.).
