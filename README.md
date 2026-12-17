@@ -4,4 +4,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.145 (Sniper refeito com o modelo ORIGINAL do Dota 2 (rifle, capa, óculos e animações originais). Modelo antigo removido: APK menor.).
+Versão atual: v0.13.146 (Árvore de talentos (níveis 10/15/20/25) para todos os heróis: botão pulsando na HUD, painel completo e tecla Y. Bots também escolhem talentos.).
