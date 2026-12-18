@@ -42,13 +42,13 @@ jobs:
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           NOTAS="$V"
           [ -f notas.txt ] && NOTAS="$V ($(head -1 notas.txt))"
-          [ "$TIPO" = patch ] && cp patch.json /tmp/patch.json
+          [ "$TIPO" = patch ] && cp patch.json /tmp/patch.json; cp notas.txt /tmp/notas.txt 2>/dev/null || true
           rm -f moba-prototipo.apk patch_*.pck
           git fetch origin main
           git checkout -B main origin/main
           if [ "$TIPO" = patch ]; then
             URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/$V/patch_$V.pck"
-            jq --arg u "$URL" --arg n "$(cat notas.txt 2>/dev/null)" '. + {url: $u, notas: $n}' /tmp/patch.json > patch.json
+            jq --arg u "$URL" --arg n "$(cat /tmp/notas.txt 2>/dev/null)" '. + {url: $u, notas: $n}' /tmp/patch.json > patch.json
             git add patch.json
             if grep -q "^Atualização atual:" README.md; then sed -i "s|^Atualização atual:.*|Atualização atual: $NOTAS (baixa sozinha ao abrir o jogo).|" README.md
             else printf '\nAtualização atual: %s (baixa sozinha ao abrir o jogo).\n' "$NOTAS" >> README.md; fi
