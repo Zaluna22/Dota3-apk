@@ -1,10 +1,10 @@
 {
   "base": "0.13.150",
-  "versao": "0.13.153",
-  "sha256": "33c157fe03065ea15d769eb2b4a2c96923f7a2accd49efe091945b548200e775",
-  "tamanho": 11162552,
+  "versao": "0.13.154",
+  "sha256": "2dd3399c36f769275fb72a4c4c306fba42a23921afaf224f47a33de94b0f8fa4",
+  "tamanho": 11166672,
   "commit_base": "e8828e4",
-  "arquivos": 92,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.153/patch_v0.13.153.pck",
-  "notas": "Fotos originais do Dota em todos os itens antigos da loja. Inclui Rapier caindo na morte e Urna ganhando carga."
+  "arquivos": 93,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.154/patch_v0.13.154.pck",
+  "notas": "Abertura com a assinatura ZALUNA GAMES animada depois do logo do Dota."
 }
