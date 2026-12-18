@@ -15,9 +15,13 @@ jobs:
         run: |
           V=$(tr -d ' \n\r' < versao.txt)
           echo "V=$V" >> "$GITHUB_ENV"
-          cat moba-prototipo.apk.part-* > moba-prototipo.apk
-          if [ -f sha256.txt ]; then echo "$(tr -d ' \n\r' < sha256.txt)  moba-prototipo.apk" | sha256sum -c -; fi
-          ls -l moba-prototipo.apk
+          TIPO=apk; [ -f tipo.txt ] && TIPO=$(tr -d ' \n\r' < tipo.txt)
+          echo "TIPO=$TIPO" >> "$GITHUB_ENV"
+          if [ "$TIPO" = patch ]; then ARQ="patch_$V.pck"; cat patch.pck.part-* > "$ARQ"
+          else ARQ=moba-prototipo.apk; cat moba-prototipo.apk.part-* > "$ARQ"; fi
+          echo "ARQ=$ARQ" >> "$GITHUB_ENV"
+          if [ -f sha256.txt ]; then echo "$(tr -d ' \n\r' < sha256.txt)  $ARQ" | sha256sum -c -; fi
+          ls -l "$ARQ"
       - name: Criar release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -25,8 +29,12 @@ jobs:
           gh release delete "$V" --yes --cleanup-tag || true
           NOTAS="APK $V"
           [ -f notas.txt ] && NOTAS=$(cat notas.txt)
-          gh release create "$V" moba-prototipo.apk --title "$V" --notes "$NOTAS" --latest
-      - name: Atualizar README e apagar branch publicar
+          if [ "$TIPO" = patch ]; then
+            gh release create "$V" "$ARQ" --title "$V (atualização)" --notes "$NOTAS" --latest=false
+          else
+            gh release create "$V" "$ARQ" --title "$V" --notes "$NOTAS" --latest
+          fi
+      - name: Atualizar README/patch.json e apagar branch publicar
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -34,10 +42,21 @@ jobs:
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           NOTAS="$V"
           [ -f notas.txt ] && NOTAS="$V ($(head -1 notas.txt))"
-          rm -f moba-prototipo.apk
+          [ "$TIPO" = patch ] && cp patch.json /tmp/patch.json
+          rm -f moba-prototipo.apk patch_*.pck
           git fetch origin main
           git checkout -B main origin/main
-          sed -i "s|^Versão atual:.*|Versão atual: $NOTAS.|" README.md
-          git commit -am "README: versão atual $V" || true
+          if [ "$TIPO" = patch ]; then
+            URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/$V/patch_$V.pck"
+            jq --arg u "$URL" --arg n "$(cat notas.txt 2>/dev/null)" '. + {url: $u, notas: $n}' /tmp/patch.json > patch.json
+            git add patch.json
+            if grep -q "^Atualização atual:" README.md; then sed -i "s|^Atualização atual:.*|Atualização atual: $NOTAS (baixa sozinha ao abrir o jogo).|" README.md
+            else printf '\nAtualização atual: %s (baixa sozinha ao abrir o jogo).\n' "$NOTAS" >> README.md; fi
+          else
+            git rm -q --ignore-unmatch patch.json
+            sed -i "s|^Versão atual:.*|Versão atual: $NOTAS.|" README.md
+            sed -i "/^Atualização atual:/d" README.md
+          fi
+          git commit -am "README: $TIPO $V" || true
           git push origin main
           git push origin --delete publicar
