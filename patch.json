@@ -1,10 +1,10 @@
 {
   "base": "0.13.150",
-  "versao": "0.13.154",
-  "sha256": "2dd3399c36f769275fb72a4c4c306fba42a23921afaf224f47a33de94b0f8fa4",
-  "tamanho": 11166672,
+  "versao": "0.13.155",
+  "sha256": "e94faa0338fb6f905afb5a7d652da44b974b5d4d01a28de84f46ce90dbf998fe",
+  "tamanho": 11168792,
   "commit_base": "e8828e4",
-  "arquivos": 93,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.154/patch_v0.13.154.pck",
-  "notas": "Abertura com a assinatura ZALUNA GAMES animada depois do logo do Dota."
+  "arquivos": 94,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.155/patch_v0.13.155.pck",
+  "notas": "Versão do jogo no canto da tela dos menus e atualização baixando também nos menus."
 }
