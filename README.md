@@ -6,4 +6,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 Versão atual: v0.13.150 (Atualizador automático: a partir desta versão o jogo baixa as atualizações sozinho ao abrir (pacote .pck pequeno, vale ao reabrir o jogo), sem instalar APK novo. Também: bola de fogo da torre pela metade do tamanho. Versão 0.13.150 (271).).
 
-Atualização atual: v0.13.155 (Versão do jogo no canto da tela dos menus e atualização baixando também nos menus.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.156 (Atualização agora acontece na abertura, com barra de progresso no logo Zaluna: você entra no jogo já atualizado.) (baixa sozinha ao abrir o jogo).

@@ -1,10 +1,10 @@
 {
   "base": "0.13.150",
-  "versao": "0.13.155",
-  "sha256": "e94faa0338fb6f905afb5a7d652da44b974b5d4d01a28de84f46ce90dbf998fe",
-  "tamanho": 11168792,
+  "versao": "0.13.156",
+  "sha256": "38c196e049d47883c1b93ac58340cabc1a2d7ce0844446ab8c5cfe2291097522",
+  "tamanho": 11175828,
   "commit_base": "e8828e4",
-  "arquivos": 94,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.155/patch_v0.13.155.pck",
-  "notas": "Versão do jogo no canto da tela dos menus e atualização baixando também nos menus."
+  "arquivos": 96,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.156/patch_v0.13.156.pck",
+  "notas": "Atualização agora acontece na abertura, com barra de progresso no logo Zaluna: você entra no jogo já atualizado."
 }
