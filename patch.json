@@ -1,10 +1,10 @@
 {
   "base": "0.13.150",
-  "versao": "0.13.152",
-  "sha256": "ffe9204686e865bf88dabffb9e068fd9439081a4edcac4ad4ce1a52a211ea7ea",
-  "tamanho": 9780984,
+  "versao": "0.13.153",
+  "sha256": "33c157fe03065ea15d769eb2b4a2c96923f7a2accd49efe091945b548200e775",
+  "tamanho": 11162552,
   "commit_base": "e8828e4",
-  "arquivos": 5,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.152/patch_v0.13.152.pck",
-  "notas": "Rapier cai no chão quando o herói morre (outro herói pega). Urna das Sombras ganha carga com morte de herói inimigo perto."
+  "arquivos": 92,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.153/patch_v0.13.153.pck",
+  "notas": "Fotos originais do Dota em todos os itens antigos da loja. Inclui Rapier caindo na morte e Urna ganhando carga."
 }
