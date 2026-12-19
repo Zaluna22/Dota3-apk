@@ -1,10 +1,10 @@
 {
   "base": "0.13.156",
-  "versao": "0.13.162",
-  "sha256": "84db0239bc0f05dc26c5e48b5960fb629d86fb6e3908d00c464e2739478e2cf5",
-  "tamanho": 10484652,
+  "versao": "0.13.163",
+  "sha256": "0c5fa18c9cc899e26a5226a5d94cbc2bf4b8a2b8c15dcc818ac1d204551567f7",
+  "tamanho": 10485548,
   "commit_base": "1c52ff2",
   "arquivos": 8,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.162/patch_v0.13.162.pck",
-  "notas": "Água do rio um pouco mais leve no celular, mesma imagem."
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.163/patch_v0.13.163.pck",
+  "notas": "Câmera de costas: dando mais zoom, a câmera desce e vai para trás do herói, olhando para onde ele olha."
 }
