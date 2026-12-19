@@ -1,10 +1,10 @@
 {
   "base": "0.13.156",
-  "versao": "0.13.157",
-  "sha256": "a670ab7e0ea449268f11c886cbca6fa2544661aae3af8082788189535c0db200",
-  "tamanho": 10028484,
+  "versao": "0.13.158",
+  "sha256": "48725d1d9a014130e0d3e47941ab7a958a2d0b64cf80ddbf28bfd9283ec15e86",
+  "tamanho": 10289088,
   "commit_base": "1c52ff2",
-  "arquivos": 3,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.157/patch_v0.13.157.pck",
-  "notas": "Minimapa no estilo do Dota 2: fundo com a arte do mapa, heróis como setas coloridas apontando para onde andam, torres quadradas e creeps verdes/vermelhos"
+  "arquivos": 4,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.158/patch_v0.13.158.pck",
+  "notas": "Desempenho: as torres paravam de gerar erros a cada instante, o que pesava no celular."
 }
