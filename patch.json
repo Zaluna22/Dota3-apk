@@ -1,10 +1,10 @@
 {
   "base": "0.13.156",
-  "versao": "0.13.159",
-  "sha256": "dba39e42828ec6984891f3adac4855b7121fce41ad817b1b220e52f67a1f6f79",
-  "tamanho": 10429692,
+  "versao": "0.13.160",
+  "sha256": "0cb4e9cce992492cf776acd731397f1f076d14b663825cc4a90c2ec3a1055919",
+  "tamanho": 10445212,
   "commit_base": "1c52ff2",
-  "arquivos": 5,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.159/patch_v0.13.159.pck",
-  "notas": "Jogo mais leve no nível máximo: a interface não se redesenha inteira a cada quadro quando há talento para escolher, e o TP dos bots não gera mais erro."
+  "arquivos": 7,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.160/patch_v0.13.160.pck",
+  "notas": "Rio bem mais leve: mais FPS na luta, mesmo visual."
 }
