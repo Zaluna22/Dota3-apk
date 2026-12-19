@@ -1,10 +1,10 @@
 {
   "base": "0.13.156",
-  "versao": "0.13.161",
-  "sha256": "764aa1b7b0e86d5f7993761d27697ef9b8a00363b34bdcde6e5651f11856a35d",
-  "tamanho": 10445564,
+  "versao": "0.13.162",
+  "sha256": "84db0239bc0f05dc26c5e48b5960fb629d86fb6e3908d00c464e2739478e2cf5",
+  "tamanho": 10484652,
   "commit_base": "1c52ff2",
-  "arquivos": 7,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.161/patch_v0.13.161.pck",
-  "notas": "Testar gargalo agora mede a água e o fundo do rio separados, e a água do rio ficou um pouco mais leve no celular sem mudar a imagem."
+  "arquivos": 8,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.162/patch_v0.13.162.pck",
+  "notas": "Água do rio um pouco mais leve no celular, mesma imagem."
 }
