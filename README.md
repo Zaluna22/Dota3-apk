@@ -7,4 +7,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 Versão atual: v0.13.156-apk (Instale uma vez: a atualização passa a acontecer na abertura, com barra no logo Zaluna, e você entra no jogo já atualizado.).
 
 
-Atualização atual: v0.13.164 (Creeps da selva de verdade: 28 acampamentos com os modelos do Dota 2 e o Roshan. Minimapa: aliados em gota, inimigos em seta, acampamentos em triângulo.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.165 (Creeps da selva leves: texturas comprimidas com mipmaps e menos processamento dos acampamentos (FPS ao 1:00)) (baixa sozinha ao abrir o jogo).
