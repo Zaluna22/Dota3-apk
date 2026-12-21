@@ -7,4 +7,4 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 Versão atual: v0.13.156-apk (Instale uma vez: a atualização passa a acontecer na abertura, com barra no logo Zaluna, e você entra no jogo já atualizado.).
 
 
-Atualização atual: v0.13.168 (Bots mais parecidos com o Dota 2: até 10 min ficam na lane farmando, só o suporte caça; depois os cores só caçam alvo fraco, no máximo 3 por caçada; o meio passa a farmar a selva; e os bots agora socorrem você quando está apanhando de herói por perto.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.169 (Novo herói: Nyx Assassin (nº 15, Universal). Impale, Mind Flare, Spiked Carapace e Vendetta com modelo, efeitos, sons e ícones originais; com Cetro de Aghanim o R vira Burrow. Também: a tela de heróis não tampa mais a Crystal Maiden.) (baixa sozinha ao abrir o jogo).
