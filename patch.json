@@ -1,10 +1,10 @@
 {
   "base": "0.13.156",
-  "versao": "0.13.167",
-  "sha256": "1586c8fbf1f4c69b5902fd01a9319af345293f2f854991440049f9b082290f3d",
-  "tamanho": 39329048,
+  "versao": "0.13.168",
+  "sha256": "6a5bc51a7a179c6bb6c5de2cad8c198300f99a99bb4bc88cde4ba0257da8cfee",
+  "tamanho": 39330840,
   "commit_base": "1c52ff2",
   "arquivos": 165,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.167/patch_v0.13.167.pck",
-  "notas": "As duas fossas do Roshan no rio, cercadas de pedras do Dota, com caverna, tochas e ossos; o Roshan alterna entre a de cima e a de baixo."
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.168/patch_v0.13.168.pck",
+  "notas": "Bots mais parecidos com o Dota 2: até 10 min ficam na lane farmando, só o suporte caça; depois os cores só caçam alvo fraco, no máximo 3 por caçada; o meio passa a farmar a selva; e os bots agora socorrem você quando está apanhando de herói por perto."
 }
