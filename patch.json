@@ -1,10 +1,10 @@
 {
   "base": "0.13.156",
-  "versao": "0.13.169",
-  "sha256": "9e252c35258082a606e5ee96eccbfce95db9e7878d0b19301cd10d0168671baa",
-  "tamanho": 45552732,
+  "versao": "0.13.170",
+  "sha256": "767a13148f4b97dc1e6124e1beda6d2888a27a52e240771cfa8977af9b15bae3",
+  "tamanho": 45554684,
   "commit_base": "1c52ff2",
   "arquivos": 231,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.169/patch_v0.13.169.pck",
-  "notas": "Novo herói: Nyx Assassin (nº 15, Universal). Impale, Mind Flare, Spiked Carapace e Vendetta com modelo, efeitos, sons e ícones originais; com Cetro de Aghanim o R vira Burrow. Também: a tela de heróis não tampa mais a Crystal Maiden."
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.170/patch_v0.13.170.pck",
+  "notas": "HUD mais leve (joystick não redesenha a HUD inteira); gargalo da HUD em 3 partes; Nyx: ícone Burrow/Unburrow no R e bot não fica enterrado parado"
 }
