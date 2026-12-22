@@ -7,3 +7,5 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
+
+Atualização atual: v0.13.173 (Interface mais leve (mesmo visual)) (baixa sozinha ao abrir o jogo).
