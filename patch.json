@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.173",
-  "sha256": "789fc576d7a6ad3eb2429e8338263e40f49697d235bdf7531367559805e0fcc8",
-  "tamanho": 9486692,
+  "versao": "0.13.174",
+  "sha256": "f974ae86a6d2b7016b208891a23622b5354bbc1cba5fe29a7fecc1f6cb836a1a",
+  "tamanho": 31919368,
   "commit_base": "768de7f",
-  "arquivos": 2,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.173/patch_v0.13.173.pck",
-  "notas": "Interface mais leve (mesmo visual)"
+  "arquivos": 11,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.174/patch_v0.13.174.pck",
+  "notas": "Mais FPS: HUD fixa e rio mais leves, mesmo visual"
 }

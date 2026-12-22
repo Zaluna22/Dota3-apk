@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.173 (Interface mais leve (mesmo visual)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.174 (Mais FPS: HUD fixa e rio mais leves, mesmo visual) (baixa sozinha ao abrir o jogo).
