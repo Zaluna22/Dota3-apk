@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.176 (Mais FPS no celular: simulação a 20 ticks/s (física e bots mais leves), movimento continua liso. Teste de gargalo com etapa 'simulação 30 Hz'.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.177 (Fossas do Roshan menores, na escala do Dota 2 (mesma arte)) (baixa sozinha ao abrir o jogo).

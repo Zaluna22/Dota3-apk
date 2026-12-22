@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.176",
-  "sha256": "5adc86a45cc7f0e84ee302be92c5bc1cc3837d088d86815b253c47691783285a",
-  "tamanho": 31921544,
+  "versao": "0.13.177",
+  "sha256": "8d82b6b0cf06f6fc49133bb57ed3e37161a561e5727834955dea0db1e419fafd",
+  "tamanho": 31927332,
   "commit_base": "768de7f",
-  "arquivos": 11,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.176/patch_v0.13.176.pck",
-  "notas": "Mais FPS no celular: simulação a 20 ticks/s (física e bots mais leves), movimento continua liso. Teste de gargalo com etapa 'simulação 30 Hz'."
+  "arquivos": 12,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.177/patch_v0.13.177.pck",
+  "notas": "Fossas do Roshan menores, na escala do Dota 2 (mesma arte)"
 }
