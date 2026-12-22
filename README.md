@@ -4,7 +4,6 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.156-apk (Instale uma vez: a atualização passa a acontecer na abertura, com barra no logo Zaluna, e você entra no jogo já atualizado.).
+Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
-Atualização atual: v0.13.171 (Teste de gargalo em 2 colunas (cabe na tela)) (baixa sozinha ao abrir o jogo).
