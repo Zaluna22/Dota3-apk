@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.174",
-  "sha256": "f974ae86a6d2b7016b208891a23622b5354bbc1cba5fe29a7fecc1f6cb836a1a",
-  "tamanho": 31919368,
+  "versao": "0.13.175",
+  "sha256": "8deafe0ba53a4001aee1a8951e4047b0c27dabf0228245433bf4122256630134",
+  "tamanho": 31921352,
   "commit_base": "768de7f",
   "arquivos": 11,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.174/patch_v0.13.174.pck",
-  "notas": "Mais FPS: HUD fixa e rio mais leves, mesmo visual"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.175/patch_v0.13.175.pck",
+  "notas": "Teste de gargalo confiável: alterna desligado/normal a cada 0,6 s e mostra a diferença ± erro. Jogo igual."
 }
