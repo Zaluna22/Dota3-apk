@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.175 (Teste de gargalo confiável: alterna desligado/normal a cada 0,6 s e mostra a diferença ± erro. Jogo igual.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.176 (Mais FPS no celular: simulação a 20 ticks/s (física e bots mais leves), movimento continua liso. Teste de gargalo com etapa 'simulação 30 Hz'.) (baixa sozinha ao abrir o jogo).
