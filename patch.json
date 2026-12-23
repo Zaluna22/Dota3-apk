@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.177",
-  "sha256": "8d82b6b0cf06f6fc49133bb57ed3e37161a561e5727834955dea0db1e419fafd",
-  "tamanho": 31927332,
+  "versao": "0.13.178",
+  "sha256": "22064602f7cc75643810dc57e4fd9caf0e746403e52a9bd4a845d2819e437205",
+  "tamanho": 32080320,
   "commit_base": "768de7f",
-  "arquivos": 12,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.177/patch_v0.13.177.pck",
-  "notas": "Fossas do Roshan menores, na escala do Dota 2 (mesma arte)"
+  "arquivos": 13,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.178/patch_v0.13.178.pck",
+  "notas": "Opções -> LUTA 5x5 MÁX + testar gargalo (10 heróis nível 30 com itens no meio, gargalo automático); etapas novas: sem efeitos de itens, sem partículas (todas); fitas e espinhos da Blade Mail reaproveitados (mesmo visual)"
 }
