@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.179",
-  "sha256": "11497cab27f9b205bd28b15643ebafd838686f9ef7572a1f9575c63fd5b99241",
-  "tamanho": 32082864,
+  "versao": "0.13.180",
+  "sha256": "ae5dad9b9d51900daf9b927d186aca8dedc40f8791de32e2dfad86ac7bcd8e94",
+  "tamanho": 32087992,
   "commit_base": "768de7f",
-  "arquivos": 13,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.179/patch_v0.13.179.pck",
-  "notas": "Barras de vida mais leves (mesmo visual) e teste de gargalo com etapas novas: sem sombras, sem animação, sem heróis e sem creeps. Opções -> LUTA 5x5 MÁX + testar gargalo."
+  "arquivos": 14,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.180/patch_v0.13.180.pck",
+  "notas": "Chão e animação dos heróis mais leves no celular, com o mesmo visual: o chão pula a conta da margem do rio onde ela não muda nada, e heróis e creeps longe do centro da tela animam em meia taxa (perto continua igual). Opções -> LUTA 5x5 MÁX + testar gargalo para medir de novo."
 }

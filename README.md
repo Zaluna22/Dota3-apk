@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.179 (Barras de vida mais leves (mesmo visual) e teste de gargalo com etapas novas: sem sombras, sem animação, sem heróis e sem creeps. Opções -> LUTA 5x5 MÁX + testar gargalo.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.180 (Chão e animação dos heróis mais leves no celular, com o mesmo visual: o chão pula a conta da margem do rio onde ela não muda nada, e heróis e creeps longe do centro da tela animam em meia taxa (perto continua igual). Opções -> LUTA 5x5 MÁX + testar gargalo para medir de novo.) (baixa sozinha ao abrir o jogo).
