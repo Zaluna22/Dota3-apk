@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.178 (Opções -> LUTA 5x5 MÁX + testar gargalo (10 heróis nível 30 com itens no meio, gargalo automático); etapas novas: sem efeitos de itens, sem partículas (todas); fitas e espinhos da Blade Mail reaproveitados (mesmo visual)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.179 (Barras de vida mais leves (mesmo visual) e teste de gargalo com etapas novas: sem sombras, sem animação, sem heróis e sem creeps. Opções -> LUTA 5x5 MÁX + testar gargalo.) (baixa sozinha ao abrir o jogo).

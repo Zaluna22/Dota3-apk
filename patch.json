@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.178",
-  "sha256": "22064602f7cc75643810dc57e4fd9caf0e746403e52a9bd4a845d2819e437205",
-  "tamanho": 32080320,
+  "versao": "0.13.179",
+  "sha256": "11497cab27f9b205bd28b15643ebafd838686f9ef7572a1f9575c63fd5b99241",
+  "tamanho": 32082864,
   "commit_base": "768de7f",
   "arquivos": 13,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.178/patch_v0.13.178.pck",
-  "notas": "Opções -> LUTA 5x5 MÁX + testar gargalo (10 heróis nível 30 com itens no meio, gargalo automático); etapas novas: sem efeitos de itens, sem partículas (todas); fitas e espinhos da Blade Mail reaproveitados (mesmo visual)"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.179/patch_v0.13.179.pck",
+  "notas": "Barras de vida mais leves (mesmo visual) e teste de gargalo com etapas novas: sem sombras, sem animação, sem heróis e sem creeps. Opções -> LUTA 5x5 MÁX + testar gargalo."
 }
