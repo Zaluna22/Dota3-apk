@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.182 (Animação e partículas mais leves, mesmo visual) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.183 (Itens dos heróis gastam menos CPU (auras), mesmo jogo) (baixa sozinha ao abrir o jogo).

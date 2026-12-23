@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.182",
-  "sha256": "f560f7980056775e85ab047e0ffa606e03c5e2dee981001e3bca9202749cf819",
-  "tamanho": 32396200,
+  "versao": "0.13.183",
+  "sha256": "427226ccf72be0704e6b82bf541e922492ad5d4d990383cfed4cc2acf01e238b",
+  "tamanho": 32537348,
   "commit_base": "768de7f",
-  "arquivos": 16,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.182/patch_v0.13.182.pck",
-  "notas": "Animação e partículas mais leves, mesmo visual"
+  "arquivos": 17,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.183/patch_v0.13.183.pck",
+  "notas": "Itens dos heróis gastam menos CPU (auras), mesmo jogo"
 }
