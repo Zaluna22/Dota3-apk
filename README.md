@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.180 (Chão e animação dos heróis mais leves no celular, com o mesmo visual: o chão pula a conta da margem do rio onde ela não muda nada, e heróis e creeps longe do centro da tela animam em meia taxa (perto continua igual). Opções -> LUTA 5x5 MÁX + testar gargalo para medir de novo.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.181 (Animação mais leve nas brigas 5x5 no celular, com o mesmo visual: quando o FPS cai abaixo de 38, heróis e creeps na tela (menos o seu herói) atualizam a animação em quadros alternados, metade num quadro e metade no outro, sem perder tempo de animação.) (baixa sozinha ao abrir o jogo).

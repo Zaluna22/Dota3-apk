@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.180",
-  "sha256": "ae5dad9b9d51900daf9b927d186aca8dedc40f8791de32e2dfad86ac7bcd8e94",
-  "tamanho": 32087992,
+  "versao": "0.13.181",
+  "sha256": "241ed84916bc3afb1c51bfc03995b80329cadfa0a2821f93288160d867b468b9",
+  "tamanho": 32087448,
   "commit_base": "768de7f",
   "arquivos": 14,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.180/patch_v0.13.180.pck",
-  "notas": "Chão e animação dos heróis mais leves no celular, com o mesmo visual: o chão pula a conta da margem do rio onde ela não muda nada, e heróis e creeps longe do centro da tela animam em meia taxa (perto continua igual). Opções -> LUTA 5x5 MÁX + testar gargalo para medir de novo."
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.181/patch_v0.13.181.pck",
+  "notas": "Animação mais leve nas brigas 5x5 no celular, com o mesmo visual: quando o FPS cai abaixo de 38, heróis e creeps na tela (menos o seu herói) atualizam a animação em quadros alternados, metade num quadro e metade no outro, sem perder tempo de animação."
 }
