@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.181 (Animação mais leve nas brigas 5x5 no celular, com o mesmo visual: quando o FPS cai abaixo de 38, heróis e creeps na tela (menos o seu herói) atualizam a animação em quadros alternados, metade num quadro e metade no outro, sem perder tempo de animação.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.182 (Animação e partículas mais leves, mesmo visual) (baixa sozinha ao abrir o jogo).
