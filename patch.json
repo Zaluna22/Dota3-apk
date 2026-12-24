@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.184",
-  "sha256": "50bd8e5140c3194a0737f1ee62c5fce219e4d03090d1eb2f420f6c32b15f805f",
-  "tamanho": 32576268,
+  "versao": "0.13.185",
+  "sha256": "3ab076c8e47c6874c339c1780f67441e30eb4f83d15d6544b4080ef810a24433",
+  "tamanho": 32891116,
   "commit_base": "768de7f",
-  "arquivos": 18,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.184/patch_v0.13.184.pck",
-  "notas": "selva em sono fundo: acampamentos sem ninguém perto param de gastar CPU (mesmo jogo/visual)"
+  "arquivos": 36,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.185/patch_v0.13.185.pck",
+  "notas": "partículas e animação mais leves, mesmo visual (pack do Muse)"
 }

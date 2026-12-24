@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.184 (selva em sono fundo: acampamentos sem ninguém perto param de gastar CPU (mesmo jogo/visual)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.185 (partículas e animação mais leves, mesmo visual (pack do Muse)) (baixa sozinha ao abrir o jogo).
