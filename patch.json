@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.187",
-  "sha256": "61f14231835575de992f4f2f6aba635e49a968bac5e63b14a104e592d9154013",
-  "tamanho": 32909992,
+  "versao": "0.13.188",
+  "sha256": "2df899e6ab5de77da2633d4afdc1f7b31dcd7fc0ac44dbb2bc453da3706de72c",
+  "tamanho": 33146048,
   "commit_base": "768de7f",
-  "arquivos": 37,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.187/patch_v0.13.187.pck",
-  "notas": "HUD fixa em 3 faixas em cache (topo, painel do herói, botões da direita): mesmo visual, menos trabalho por quadro. Depois de atualizar, mande o print do Opções → LUTA 5x5 MÁX."
+  "arquivos": 59,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.188/patch_v0.13.188.pck",
+  "notas": "Jogo mais leve por baixo (FPS rodada 3): efeitos, unidades, bots, cenário e 6 shaders com menos custo, mesmo visual. Atualiza sozinho ao abrir o jogo (base APK 0.13.172)."
 }

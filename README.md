@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.187 (HUD fixa em 3 faixas em cache (topo, painel do herói, botões da direita): mesmo visual, menos trabalho por quadro. Depois de atualizar, mande o print do Opções → LUTA 5x5 MÁX.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.188 (Jogo mais leve por baixo (FPS rodada 3): efeitos, unidades, bots, cenário e 6 shaders com menos custo, mesmo visual. Atualiza sozinho ao abrir o jogo (base APK 0.13.172).) (baixa sozinha ao abrir o jogo).
