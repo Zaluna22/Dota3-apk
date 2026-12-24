@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.185",
-  "sha256": "3ab076c8e47c6874c339c1780f67441e30eb4f83d15d6544b4080ef810a24433",
-  "tamanho": 32891116,
+  "versao": "0.13.186",
+  "sha256": "3da222083404f7bcabf0ac7c9b68f151e6c85f878ad52aecc9209be9d103e3f7",
+  "tamanho": 32905128,
   "commit_base": "768de7f",
-  "arquivos": 36,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.185/patch_v0.13.185.pck",
-  "notas": "partículas e animação mais leves, mesmo visual (pack do Muse)"
+  "arquivos": 37,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.186/patch_v0.13.186.pck",
+  "notas": "FPS rodada 2: névoa, chão, câmera, bots, selva e pools mais leves, mesmo visual (pack do Muse)"
 }

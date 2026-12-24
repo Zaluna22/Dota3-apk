@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.185 (partículas e animação mais leves, mesmo visual (pack do Muse)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.186 (FPS rodada 2: névoa, chão, câmera, bots, selva e pools mais leves, mesmo visual (pack do Muse)) (baixa sozinha ao abrir o jogo).
