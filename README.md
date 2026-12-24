@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.186 (FPS rodada 2: névoa, chão, câmera, bots, selva e pools mais leves, mesmo visual (pack do Muse)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.187 (HUD fixa em 3 faixas em cache (topo, painel do herói, botões da direita): mesmo visual, menos trabalho por quadro. Depois de atualizar, mande o print do Opções → LUTA 5x5 MÁX.) (baixa sozinha ao abrir o jogo).

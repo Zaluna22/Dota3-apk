@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.186",
-  "sha256": "3da222083404f7bcabf0ac7c9b68f151e6c85f878ad52aecc9209be9d103e3f7",
-  "tamanho": 32905128,
+  "versao": "0.13.187",
+  "sha256": "61f14231835575de992f4f2f6aba635e49a968bac5e63b14a104e592d9154013",
+  "tamanho": 32909992,
   "commit_base": "768de7f",
   "arquivos": 37,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.186/patch_v0.13.186.pck",
-  "notas": "FPS rodada 2: névoa, chão, câmera, bots, selva e pools mais leves, mesmo visual (pack do Muse)"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.187/patch_v0.13.187.pck",
+  "notas": "HUD fixa em 3 faixas em cache (topo, painel do herói, botões da direita): mesmo visual, menos trabalho por quadro. Depois de atualizar, mande o print do Opções → LUTA 5x5 MÁX."
 }
