@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.188 (Jogo mais leve por baixo (FPS rodada 3): efeitos, unidades, bots, cenário e 6 shaders com menos custo, mesmo visual. Atualiza sozinho ao abrir o jogo (base APK 0.13.172).) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.189 (Árvores vermelhas do Dire em tamanhos variados (posições do Dota 7.42) e correção da Nyx: Blink, TP e nascer/renascer não deixam mais ela enterrada ou presa. Atualiza sozinho ao abrir o jogo (base APK 0.13.172).) (baixa sozinha ao abrir o jogo).
