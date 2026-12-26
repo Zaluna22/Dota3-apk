@@ -4,7 +4,7 @@ APK do protótipo pessoal DOTA 3 (Android). O código fica num repositório priv
 
 **Baixar a versão mais nova:** https://github.com/Zaluna22/Dota3-apk/releases/latest/download/moba-prototipo.apk
 
-Versão atual: v0.13.191 (APK completo com o botão Mapa exato (teste) em Opções e o mapa inteiro do Dota 2 já dentro. Pesado: se travar, desligue no mesmo botão.).
+Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o mapa inteiro do Dota 2 de verdade no celular. Pesado: se travar, desligue no mesmo botão.).
 
 
 
