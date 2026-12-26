@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.189 (Árvores vermelhas do Dire em tamanhos variados (posições do Dota 7.42) e correção da Nyx: Blink, TP e nascer/renascer não deixam mais ela enterrada ou presa. Atualiza sozinho ao abrir o jogo (base APK 0.13.172).) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.190 (Time sorteado Radiant/Dire como no Dota 2: nasce na fonte do próprio lado, vence derrubando o Ancient inimigo, cores de aliado/inimigo do ponto de vista do jogador.) (baixa sozinha ao abrir o jogo).

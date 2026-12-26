@@ -1,10 +1,10 @@
 {
   "base": "0.13.172",
-  "versao": "0.13.189",
-  "sha256": "3c05c7fdd6c13da3d47fefae9ca0ee145a056a9257f33264d82b98fa5d3a8f94",
-  "tamanho": 37731148,
+  "versao": "0.13.190",
+  "sha256": "fe10bc57dc637e79c989f126e937efefaefc8d3289c239e7368386f80311197f",
+  "tamanho": 37732060,
   "commit_base": "768de7f",
   "arquivos": 72,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.189/patch_v0.13.189.pck",
-  "notas": "Árvores vermelhas do Dire em tamanhos variados (posições do Dota 7.42) e correção da Nyx: Blink, TP e nascer/renascer não deixam mais ela enterrada ou presa. Atualiza sozinho ao abrir o jogo (base APK 0.13.172)."
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.190/patch_v0.13.190.pck",
+  "notas": "Time sorteado Radiant/Dire como no Dota 2: nasce na fonte do próprio lado, vence derrubando o Ancient inimigo, cores de aliado/inimigo do ponto de vista do jogador."
 }
