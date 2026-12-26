@@ -8,4 +8,4 @@ Versão atual: v0.13.172 (Mais FPS: CPU/bots e vazamento ao longo da partida).
 
 
 
-Atualização atual: v0.13.190 (Time sorteado Radiant/Dire como no Dota 2: nasce na fonte do próprio lado, vence derrubando o Ancient inimigo, cores de aliado/inimigo do ponto de vista do jogador.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.191 (Botão novo em Opções: Mapa exato (teste). Liga o mapa inteiro do Dota 2 e reinicia a partida; é pesado, desligue no mesmo botão se travar.) (baixa sozinha ao abrir o jogo).
