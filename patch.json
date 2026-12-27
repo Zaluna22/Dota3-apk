@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.197",
-  "sha256": "f706f2408fd4ad15fede5f6af493bed62e119c22c341b1e25569fb92502a554b",
-  "tamanho": 254150196,
+  "versao": "0.13.198",
+  "sha256": "e83908d90f214baf520e8b3a15f833b3a4a42d0a251970799fa866f3c4441471",
+  "tamanho": 254150356,
   "commit_base": "925536dc",
   "arquivos": 429,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.197/patch_v0.13.197.pck",
-  "notas": "Árvores da v2 no mapa padrão e relógio da tela de estratégia não conta mais a travada (30 s usáveis). 2026-12-27"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.198/patch_v0.13.198.pck",
+  "notas": "Corrige o chão cinza, o bloco gigante e as árvores brancas ao cortar ou comer árvore (árvores da v2). 2026-12-27"
 }

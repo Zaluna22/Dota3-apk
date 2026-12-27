@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.197 (Árvores da v2 no mapa padrão e relógio da tela de estratégia não conta mais a travada (30 s usáveis). 2026-12-27) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.198 (Corrige o chão cinza, o bloco gigante e as árvores brancas ao cortar ou comer árvore (árvores da v2). 2026-12-27) (baixa sozinha ao abrir o jogo).
