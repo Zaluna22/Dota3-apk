@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.193 (Mapa exato v1 (versão anterior, mais leve: 316 mil triângulos, 4 atlas de textura) no lugar da v2, ligado por padrão (Opções -> Mapa novo (reinicia) desliga). Correção do APK para achar os arquivos do mapa. Patch sobre o APK 0.13.192.) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.194 (Mapa exato v2 em teste: liga no botão 'Mapa exato v2 (teste)' nas Opções. Mapa original do Dota com o rio atual inteiro, chão pela malha (escadas sobem) e cristais sem tela azul. A v1 continua sendo o padrão. 2026-12-27) (baixa sozinha ao abrir o jogo).
