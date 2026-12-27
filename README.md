@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.195 (Mapa exato v2 em teste: o chão agora segue o mapa de verdade (escadas sobem e os heróis não nascem mais enterrados na base) e o terreno ganhou luz e sombra no relevo. Liga no botão 'Mapa exato v2 (teste)' nas Opções. 2026-12-27) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.196 (Mapa exato v2 em teste: a grama agora é a mesma do mapa padrão. Liga no botão 'Mapa exato v2 (teste)' nas Opções. 2026-12-27) (baixa sozinha ao abrir o jogo).

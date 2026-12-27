@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.195",
-  "sha256": "b8d6119346f21f7fc8934f858adb096acf0f9653a99fdd5ccda824c922248aa9",
-  "tamanho": 254094448,
+  "versao": "0.13.196",
+  "sha256": "4967763d7adb4355a21409c4d0b43a06bef8bf8446b613de229be7684ec34e06",
+  "tamanho": 254094704,
   "commit_base": "925536dc",
   "arquivos": 427,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.195/patch_v0.13.195.pck",
-  "notas": "Mapa exato v2 em teste: o chão agora segue o mapa de verdade (escadas sobem e os heróis não nascem mais enterrados na base) e o terreno ganhou luz e sombra no relevo. Liga no botão 'Mapa exato v2 (teste)' nas Opções. 2026-12-27"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.196/patch_v0.13.196.pck",
+  "notas": "Mapa exato v2 em teste: a grama agora é a mesma do mapa padrão. Liga no botão 'Mapa exato v2 (teste)' nas Opções. 2026-12-27"
 }
