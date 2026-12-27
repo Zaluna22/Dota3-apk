@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.194 (Mapa exato v2 em teste: liga no botão 'Mapa exato v2 (teste)' nas Opções. Mapa original do Dota com o rio atual inteiro, chão pela malha (escadas sobem) e cristais sem tela azul. A v1 continua sendo o padrão. 2026-12-27) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.195 (Mapa exato v2 em teste: o chão agora segue o mapa de verdade (escadas sobem e os heróis não nascem mais enterrados na base) e o terreno ganhou luz e sombra no relevo. Liga no botão 'Mapa exato v2 (teste)' nas Opções. 2026-12-27) (baixa sozinha ao abrir o jogo).
