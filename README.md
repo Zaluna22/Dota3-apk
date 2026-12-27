@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.198 (Corrige o chão cinza, o bloco gigante e as árvores brancas ao cortar ou comer árvore (árvores da v2). 2026-12-27) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.199 (Árvores mais naturais: luz do sol na copa, miolo e pé escuros, sombra no chão; Dire mais sóbrio com pontas escuras. 2026-12-27) (baixa sozinha ao abrir o jogo).
