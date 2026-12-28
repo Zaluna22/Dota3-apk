@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.199 (Árvores mais naturais: luz do sol na copa, miolo e pé escuros, sombra no chão; Dire mais sóbrio com pontas escuras. 2026-12-27) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.200 (Árvores do Radiant com copa de volume (lado do sol quente, sombra fria na copa, manchas por cacho, 3 tons de verde); Dire sem mudança) (baixa sozinha ao abrir o jogo).
