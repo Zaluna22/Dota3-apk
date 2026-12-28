@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.201 (Árvores do Dire mais escuras (escuro em cima, tom frio vinho/roxo, copa com volume)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.202 (Sven (herói 16): Storm Hammer, Great Cleave, Warcry, God's Strength) (baixa sozinha ao abrir o jogo).

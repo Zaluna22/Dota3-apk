@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.201",
-  "sha256": "0fff4b32d669a25c1a69d7888353c833641b1e8fa67196dbb433477bda178f0e",
-  "tamanho": 254178964,
+  "versao": "0.13.202",
+  "sha256": "cc9efceaf6275cbc9438d2e7fc3e3454999ca46e51c7b21c5c5fb9ec52cba1db",
+  "tamanho": 261958280,
   "commit_base": "925536dc",
-  "arquivos": 435,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.201/patch_v0.13.201.pck",
-  "notas": "Árvores do Dire mais escuras (escuro em cima, tom frio vinho/roxo, copa com volume)"
+  "arquivos": 523,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.202/patch_v0.13.202.pck",
+  "notas": "Sven (herói 16): Storm Hammer, Great Cleave, Warcry, God's Strength"
 }
