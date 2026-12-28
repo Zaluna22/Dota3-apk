@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.200",
-  "sha256": "f27854476efa3982886953c2ba715ef783afd10096ec7828b036321bb4a1fc51",
-  "tamanho": 254175396,
+  "versao": "0.13.201",
+  "sha256": "0fff4b32d669a25c1a69d7888353c833641b1e8fa67196dbb433477bda178f0e",
+  "tamanho": 254178964,
   "commit_base": "925536dc",
   "arquivos": 435,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.200/patch_v0.13.200.pck",
-  "notas": "Árvores do Radiant com copa de volume (lado do sol quente, sombra fria na copa, manchas por cacho, 3 tons de verde); Dire sem mudança"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.201/patch_v0.13.201.pck",
+  "notas": "Árvores do Dire mais escuras (escuro em cima, tom frio vinho/roxo, copa com volume)"
 }
