@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.202",
-  "sha256": "cc9efceaf6275cbc9438d2e7fc3e3454999ca46e51c7b21c5c5fb9ec52cba1db",
-  "tamanho": 261958280,
+  "versao": "0.13.203",
+  "sha256": "b29a22a9c495ec8f8a9523e628817d1e307dbad06d7e7ebf3461322163ac30b7",
+  "tamanho": 269303396,
   "commit_base": "925536dc",
-  "arquivos": 523,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.202/patch_v0.13.202.pck",
-  "notas": "Sven (herói 16): Storm Hammer, Great Cleave, Warcry, God's Strength"
+  "arquivos": 640,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.203/patch_v0.13.203.pck",
+  "notas": "Windranger (herói 17): Shackleshot, Powershot, Windrun, Focus Fire"
 }
