@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.204 (Windranger: corda do arco (fio da ponta de cima à de baixo, passando pela mão)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.205 (Névoa de guerra também nas copas das árvores) (baixa sozinha ao abrir o jogo).
