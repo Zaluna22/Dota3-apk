@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.208",
-  "sha256": "305d1013b81e5a6cb0603b5439c4d1667d2f9a956e9ffbbd8328579663f06b04",
-  "tamanho": 282894684,
+  "versao": "0.13.209",
+  "sha256": "21a0881cf3de9e176eade184d8412b8004f9d0dc278c85a0e1a6db2d74e8f50b",
+  "tamanho": 284635788,
   "commit_base": "925536dc",
-  "arquivos": 774,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.208/patch_v0.13.208.pck",
-  "notas": "Ursa: ícones dos poderes sem fundo preto"
+  "arquivos": 796,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.209/patch_v0.13.209.pck",
+  "notas": "Sven: efeitos originais dos poderes (manopla amarela com raios, escudo do Warcry, Sven vermelho no ult)"
 }
