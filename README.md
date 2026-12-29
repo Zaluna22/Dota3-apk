@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.207 (Prédios e decoração da base Dire extraídos do mapa exato v2) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.208 (Ursa: ícones dos poderes sem fundo preto) (baixa sozinha ao abrir o jogo).
