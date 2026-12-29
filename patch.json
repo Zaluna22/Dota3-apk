@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.203",
-  "sha256": "b29a22a9c495ec8f8a9523e628817d1e307dbad06d7e7ebf3461322163ac30b7",
-  "tamanho": 269303396,
+  "versao": "0.13.204",
+  "sha256": "aa3476d450f52d65c59c724bbb47ccac2b6cd54a0583ce76ccfb566fadcde0c6",
+  "tamanho": 269305844,
   "commit_base": "925536dc",
-  "arquivos": 640,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.203/patch_v0.13.203.pck",
-  "notas": "Windranger (herói 17): Shackleshot, Powershot, Windrun, Focus Fire"
+  "arquivos": 641,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.204/patch_v0.13.204.pck",
+  "notas": "Windranger: corda do arco (fio da ponta de cima à de baixo, passando pela mão)"
 }

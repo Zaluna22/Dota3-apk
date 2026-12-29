@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.203 (Windranger (herói 17): Shackleshot, Powershot, Windrun, Focus Fire) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.204 (Windranger: corda do arco (fio da ponta de cima à de baixo, passando pela mão)) (baixa sozinha ao abrir o jogo).
