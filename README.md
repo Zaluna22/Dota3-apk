@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.206 (Ursa (herói 18): Earthshock, Overpower, Fury Swipes, Enrage (+ inata Maul)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.207 (Prédios e decoração da base Dire extraídos do mapa exato v2) (baixa sozinha ao abrir o jogo).
