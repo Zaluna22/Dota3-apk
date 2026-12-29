@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.205",
-  "sha256": "96f6aa3f7ca319fdcb6c5c110d83a9540e0ea8a3c48b70e5a1443d8c2f1e7443",
-  "tamanho": 269308676,
+  "versao": "0.13.206",
+  "sha256": "c942047273ef4d68904d3f494bf613f4ff70412fc55d4aec181b1888fb300e5c",
+  "tamanho": 273805336,
   "commit_base": "925536dc",
-  "arquivos": 641,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.205/patch_v0.13.205.pck",
-  "notas": "Névoa de guerra também nas copas das árvores"
+  "arquivos": 724,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.206/patch_v0.13.206.pck",
+  "notas": "Ursa (herói 18): Earthshock, Overpower, Fury Swipes, Enrage (+ inata Maul)"
 }
