@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.215 (Invoker (herói 19): Quas/Wex/Exort + Invoke, 10 feitiços, Forge Spirit, Cetro/Fragmento) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.216 (Correção: herói travado girando no lugar sem andar (proteção de movimento)) (baixa sozinha ao abrir o jogo).

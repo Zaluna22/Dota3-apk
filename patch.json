@@ -12,9 +12,15 @@
       "sha256": "6d56902e26bbc8a89d7947d2f8ccb09473501fa5f0ca9bdd9b7cafa23fef9fa5",
       "tamanho": 22506608,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.215/patch_v0.13.215.pck"
+    },
+    {
+      "versao": "0.13.216",
+      "sha256": "296db387a07d601861a50acd0e042fc7f558f6327707197d0c0b3c9fa343ae73",
+      "tamanho": 9656716,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.216/patch_v0.13.216.pck"
     }
   ],
-  "ultima": "0.13.215",
+  "ultima": "0.13.216",
   "elo": true,
-  "notas": "Invoker (herói 19): Quas/Wex/Exort + Invoke, 10 feitiços, Forge Spirit, Cetro/Fragmento"
+  "notas": "Correção: herói travado girando no lugar sem andar (proteção de movimento)"
 }
