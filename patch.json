@@ -1,10 +1,13 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.213",
-  "sha256": "e872b0f650d2907355c64dec09b832777a53103884a0f9358315c4d1461a6e05",
-  "tamanho": 284739008,
+  "versao": "0.13.214",
+  "sha256": "c7bb10255c274e6394fd76032cddfd046a9ca08f76b6ec4c101c286573c1830a",
+  "tamanho": 284746816,
   "commit_base": "925536dc",
-  "arquivos": 798,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.213/patch_v0.13.213.pck",
-  "notas": "Sven: pele azul, vermelha só no God's Strength"
+  "arquivos": 799,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.214/patch_v0.13.214.pck",
+  "cadeia": [],
+  "ultima": "0.13.214",
+  "elo": false,
+  "notas": "Patch em cadeia: daqui pra frente as atualizações levam só o que mudou (esta é a última grande)"
 }

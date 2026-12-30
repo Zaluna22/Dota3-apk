@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.213 (Sven: pele azul, vermelha só no God's Strength) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.214 (Patch em cadeia: daqui pra frente as atualizações levam só o que mudou (esta é a última grande)) (baixa sozinha ao abrir o jogo).
