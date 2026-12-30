@@ -18,9 +18,15 @@
       "sha256": "296db387a07d601861a50acd0e042fc7f558f6327707197d0c0b3c9fa343ae73",
       "tamanho": 9656716,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.216/patch_v0.13.216.pck"
+    },
+    {
+      "versao": "0.13.217",
+      "sha256": "4be98a342bd3a0be3e57c8ac56d1c2722443790dd44a3f4ca91aab81ac9003ac",
+      "tamanho": 10042816,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.217/patch_v0.13.217.pck"
     }
   ],
-  "ultima": "0.13.216",
+  "ultima": "0.13.217",
   "elo": true,
-  "notas": "Correção: herói travado girando no lugar sem andar (proteção de movimento)"
+  "notas": "Sven: a pele volta ao azul depois do God's Strength (também se morrer na ulti)"
 }
