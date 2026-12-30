@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.209 (Sven: efeitos originais dos poderes (manopla amarela com raios, escudo do Warcry, Sven vermelho no ult)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.210 (Sven: no God's Strength só a pele fica vermelha (armadura e espada normais), sem aura em volta) (baixa sozinha ao abrir o jogo).

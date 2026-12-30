@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.209",
-  "sha256": "21a0881cf3de9e176eade184d8412b8004f9d0dc278c85a0e1a6db2d74e8f50b",
-  "tamanho": 284635788,
+  "versao": "0.13.210",
+  "sha256": "405893f2a242ef8e1ebe459bd40c4c10517b05646b8f435efeab9bbf0f797eed",
+  "tamanho": 284636604,
   "commit_base": "925536dc",
   "arquivos": 796,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.209/patch_v0.13.209.pck",
-  "notas": "Sven: efeitos originais dos poderes (manopla amarela com raios, escudo do Warcry, Sven vermelho no ult)"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.210/patch_v0.13.210.pck",
+  "notas": "Sven: no God's Strength só a pele fica vermelha (armadura e espada normais), sem aura em volta"
 }
