@@ -1,10 +1,10 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.212",
-  "sha256": "c8b87a67947e4ecd5f122724d1e9d3550eb811e52108110bec17b93d642d114f",
-  "tamanho": 284739312,
+  "versao": "0.13.213",
+  "sha256": "e872b0f650d2907355c64dec09b832777a53103884a0f9358315c4d1461a6e05",
+  "tamanho": 284739008,
   "commit_base": "925536dc",
   "arquivos": 798,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.212/patch_v0.13.212.pck",
-  "notas": "Sven igual à foto: pele vermelha, armadura e espada normais"
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.213/patch_v0.13.213.pck",
+  "notas": "Sven: pele azul, vermelha só no God's Strength"
 }
