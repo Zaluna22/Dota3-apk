@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.217 (Sven: a pele volta ao azul depois do God's Strength (também se morrer na ulti)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.218 (Windranger e Ursa: fitas dos poderes voltam a aparecer (corda do Shackleshot, vento do Powershot)) (baixa sozinha ao abrir o jogo).

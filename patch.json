@@ -24,9 +24,15 @@
       "sha256": "4be98a342bd3a0be3e57c8ac56d1c2722443790dd44a3f4ca91aab81ac9003ac",
       "tamanho": 10042816,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.217/patch_v0.13.217.pck"
+    },
+    {
+      "versao": "0.13.218",
+      "sha256": "2d9691091ae1b4cbb2c3fe05ccc03d2d541cc7b00785f36667cd10a1816a2037",
+      "tamanho": 9317384,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.218/patch_v0.13.218.pck"
     }
   ],
-  "ultima": "0.13.217",
+  "ultima": "0.13.218",
   "elo": true,
-  "notas": "Sven: a pele volta ao azul depois do God's Strength (também se morrer na ulti)"
+  "notas": "Windranger e Ursa: fitas dos poderes voltam a aparecer (corda do Shackleshot, vento do Powershot)"
 }
