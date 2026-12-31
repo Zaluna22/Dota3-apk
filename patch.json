@@ -36,9 +36,15 @@
       "sha256": "3de6c8b9a0a86107beb455e2a5719913b9904be7da5415f42d9ed2d244eb21ae",
       "tamanho": 2366680,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.224/patch_v0.13.224.pck"
+    },
+    {
+      "versao": "0.13.225",
+      "sha256": "2f09320092d2ff338485aa8b5b256b780181ca00a58054fcb97f34505e005d1f",
+      "tamanho": 9741728,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.225/patch_v0.13.225.pck"
     }
   ],
-  "ultima": "0.13.224",
+  "ultima": "0.13.225",
   "elo": true,
-  "notas": "Invoker com cabelo loiro (sem o brilho verde) + versão do canto mostra o último elo"
+  "notas": "Sem tela de carga depois do PLAY: botão vira PREPARANDO com fumaça girando e a partida carrega por trás"
 }
