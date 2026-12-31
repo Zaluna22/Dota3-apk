@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.228 (Quartéis quebráveis nos dois times (super creeps quando caem) + prédios da base Dire maiores) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.229 (Quartéis desabam quando destruídos + tela de fim de jogo no layout do Dota 2) (baixa sozinha ao abrir o jogo).

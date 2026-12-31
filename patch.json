@@ -60,9 +60,15 @@
       "sha256": "3f99100c85445a8d5f4679273d6be986108a4c5d063f1527324e12176078b9fb",
       "tamanho": 10180520,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.228/patch_v0.13.228.pck"
+    },
+    {
+      "versao": "0.13.229",
+      "sha256": "da295ff4180dc96a08fd3e46d95e269499a0ec69fce11e99eb18086f6f8d632b",
+      "tamanho": 9892864,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.229/patch_v0.13.229.pck"
     }
   ],
-  "ultima": "0.13.228",
+  "ultima": "0.13.229",
   "elo": true,
-  "notas": "Quartéis quebráveis nos dois times (super creeps quando caem) + prédios da base Dire maiores"
+  "notas": "Quartéis desabam quando destruídos + tela de fim de jogo no layout do Dota 2"
 }
