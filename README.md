@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.221 (Tela de carregamento: a espada anda enquanto o jogo carrega) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.222 (Mundo curvo (mini mundo, câmera estilo Dota)) (baixa sozinha ao abrir o jogo).

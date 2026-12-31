@@ -18,9 +18,15 @@
       "sha256": "675d83348d236e84cb046b8c3c19aae84f180a29172b26c5631e6e2f98e779c1",
       "tamanho": 9673028,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.221/patch_v0.13.221.pck"
+    },
+    {
+      "versao": "0.13.222",
+      "sha256": "306b475c0f42bd6efc9d7e815378c9e1a86c47f87601132e8c307a969d1393fa",
+      "tamanho": 9814324,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.222/patch_v0.13.222.pck"
     }
   ],
-  "ultima": "0.13.221",
+  "ultima": "0.13.222",
   "elo": true,
-  "notas": "Tela de carregamento: a espada anda enquanto o jogo carrega"
+  "notas": "Mundo curvo (mini mundo, câmera estilo Dota)"
 }
