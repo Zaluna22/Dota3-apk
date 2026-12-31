@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.218 (Windranger e Ursa: fitas dos poderes voltam a aparecer (corda do Shackleshot, vento do Powershot)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.219 (Abertura nova (logo Dota Mobile + Zaluna Games) e tela de carregamento com a espada do Juggernaut) (baixa sozinha ao abrir o jogo).
