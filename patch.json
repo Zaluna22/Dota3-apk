@@ -24,9 +24,15 @@
       "sha256": "306b475c0f42bd6efc9d7e815378c9e1a86c47f87601132e8c307a969d1393fa",
       "tamanho": 9814324,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.222/patch_v0.13.222.pck"
+    },
+    {
+      "versao": "0.13.223",
+      "sha256": "b832f9e7fbc1026ba197f3d6da34714e5a494b242a4efad9201827bc99f291ea",
+      "tamanho": 9442008,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.223/patch_v0.13.223.pck"
     }
   ],
-  "ultima": "0.13.222",
+  "ultima": "0.13.223",
   "elo": true,
-  "notas": "Mundo curvo (mini mundo, câmera estilo Dota)"
+  "notas": "Versão mostra o último elo + curva mais forte"
 }

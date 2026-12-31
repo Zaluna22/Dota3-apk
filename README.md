@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.222 (Mundo curvo (mini mundo, câmera estilo Dota)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.223 (Versão mostra o último elo + curva mais forte) (baixa sozinha ao abrir o jogo).
