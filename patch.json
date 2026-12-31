@@ -12,9 +12,15 @@
       "sha256": "8561906d1524af178cdfe39f7c165bd0378d2e11e76847fb2d06be3f645a7020",
       "tamanho": 10081336,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.220/patch_v0.13.220.pck"
+    },
+    {
+      "versao": "0.13.221",
+      "sha256": "675d83348d236e84cb046b8c3c19aae84f180a29172b26c5631e6e2f98e779c1",
+      "tamanho": 9673028,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.221/patch_v0.13.221.pck"
     }
   ],
-  "ultima": "0.13.220",
+  "ultima": "0.13.221",
   "elo": true,
-  "notas": "Carga mais leve: só os heróis da partida são carregados"
+  "notas": "Tela de carregamento: a espada anda enquanto o jogo carrega"
 }
