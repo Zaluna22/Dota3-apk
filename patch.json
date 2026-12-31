@@ -30,9 +30,15 @@
       "sha256": "b832f9e7fbc1026ba197f3d6da34714e5a494b242a4efad9201827bc99f291ea",
       "tamanho": 9442008,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.223/patch_v0.13.223.pck"
+    },
+    {
+      "versao": "0.13.224",
+      "sha256": "3de6c8b9a0a86107beb455e2a5719913b9904be7da5415f42d9ed2d244eb21ae",
+      "tamanho": 2366680,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.224/patch_v0.13.224.pck"
     }
   ],
-  "ultima": "0.13.223",
+  "ultima": "0.13.224",
   "elo": true,
-  "notas": "Versão mostra o último elo + curva mais forte"
+  "notas": "Invoker com cabelo loiro (sem o brilho verde) + versão do canto mostra o último elo"
 }

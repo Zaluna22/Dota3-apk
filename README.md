@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.223 (Versão mostra o último elo + curva mais forte) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.224 (Invoker com cabelo loiro (sem o brilho verde) + versão do canto mostra o último elo) (baixa sozinha ao abrir o jogo).
