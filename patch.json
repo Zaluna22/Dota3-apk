@@ -6,8 +6,15 @@
   "commit_base": "925536dc",
   "arquivos": 984,
   "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.219/patch_v0.13.219.pck",
-  "cadeia": [],
-  "ultima": "0.13.219",
-  "elo": false,
-  "notas": "Abertura nova (logo Dota Mobile + Zaluna Games) e tela de carregamento com a espada do Juggernaut"
+  "cadeia": [
+    {
+      "versao": "0.13.220",
+      "sha256": "8561906d1524af178cdfe39f7c165bd0378d2e11e76847fb2d06be3f645a7020",
+      "tamanho": 10081336,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.220/patch_v0.13.220.pck"
+    }
+  ],
+  "ultima": "0.13.220",
+  "elo": true,
+  "notas": "Carga mais leve: só os heróis da partida são carregados"
 }

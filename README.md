@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.219 (Abertura nova (logo Dota Mobile + Zaluna Games) e tela de carregamento com a espada do Juggernaut) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.220 (Carga mais leve: só os heróis da partida são carregados) (baixa sozinha ao abrir o jogo).
