@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.227 (Trilha sonora do Dota 2 (startup, menu, hero select, countdown, laning, batalha, Roshan, stingers)) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.228 (Quartéis quebráveis nos dois times (super creeps quando caem) + prédios da base Dire maiores) (baixa sozinha ao abrir o jogo).

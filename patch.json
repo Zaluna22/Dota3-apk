@@ -54,9 +54,15 @@
       "sha256": "fe8a4d5fd5511f631e7e896e8c429159d2845875a48534432a2ca2341b85ef59",
       "tamanho": 56064520,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.227/patch_v0.13.227.pck"
+    },
+    {
+      "versao": "0.13.228",
+      "sha256": "3f99100c85445a8d5f4679273d6be986108a4c5d063f1527324e12176078b9fb",
+      "tamanho": 10180520,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.228/patch_v0.13.228.pck"
     }
   ],
-  "ultima": "0.13.227",
+  "ultima": "0.13.228",
   "elo": true,
-  "notas": "Trilha sonora do Dota 2 (startup, menu, hero select, countdown, laning, batalha, Roshan, stingers)"
+  "notas": "Quartéis quebráveis nos dois times (super creeps quando caem) + prédios da base Dire maiores"
 }
