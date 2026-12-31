@@ -42,9 +42,15 @@
       "sha256": "2f09320092d2ff338485aa8b5b256b780181ca00a58054fcb97f34505e005d1f",
       "tamanho": 9741728,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.225/patch_v0.13.225.pck"
+    },
+    {
+      "versao": "0.13.226",
+      "sha256": "f1e69843ed1d8782e2aec9a419f1389ffa30310af6d0501776ae94c2b8c99b2e",
+      "tamanho": 9811060,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.226/patch_v0.13.226.pck"
     }
   ],
-  "ultima": "0.13.225",
+  "ultima": "0.13.226",
   "elo": true,
-  "notas": "Sem tela de carga depois do PLAY: botão vira PREPARANDO com fumaça girando e a partida carrega por trás"
+  "notas": ""
 }

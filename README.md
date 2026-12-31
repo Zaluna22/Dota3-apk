@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.225 (Sem tela de carga depois do PLAY: botão vira PREPARANDO com fumaça girando e a partida carrega por trás) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.226 (baixa sozinha ao abrir o jogo).
