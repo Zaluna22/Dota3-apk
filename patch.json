@@ -1,74 +1,13 @@
 {
   "base": "0.13.192",
-  "versao": "0.13.219",
-  "sha256": "3f8b82961a5f3905c9d879685c2158f012266b7dcee492894e3e51848aca1f14",
-  "tamanho": 296356928,
+  "versao": "0.13.230",
+  "sha256": "033072d29cf7b9af0c0d63e1f282c9d14d4ea4480f1d347b55fdced0f5bce355",
+  "tamanho": 342961660,
   "commit_base": "925536dc",
-  "arquivos": 984,
-  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.219/patch_v0.13.219.pck",
-  "cadeia": [
-    {
-      "versao": "0.13.220",
-      "sha256": "8561906d1524af178cdfe39f7c165bd0378d2e11e76847fb2d06be3f645a7020",
-      "tamanho": 10081336,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.220/patch_v0.13.220.pck"
-    },
-    {
-      "versao": "0.13.221",
-      "sha256": "675d83348d236e84cb046b8c3c19aae84f180a29172b26c5631e6e2f98e779c1",
-      "tamanho": 9673028,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.221/patch_v0.13.221.pck"
-    },
-    {
-      "versao": "0.13.222",
-      "sha256": "306b475c0f42bd6efc9d7e815378c9e1a86c47f87601132e8c307a969d1393fa",
-      "tamanho": 9814324,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.222/patch_v0.13.222.pck"
-    },
-    {
-      "versao": "0.13.223",
-      "sha256": "b832f9e7fbc1026ba197f3d6da34714e5a494b242a4efad9201827bc99f291ea",
-      "tamanho": 9442008,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.223/patch_v0.13.223.pck"
-    },
-    {
-      "versao": "0.13.224",
-      "sha256": "3de6c8b9a0a86107beb455e2a5719913b9904be7da5415f42d9ed2d244eb21ae",
-      "tamanho": 2366680,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.224/patch_v0.13.224.pck"
-    },
-    {
-      "versao": "0.13.225",
-      "sha256": "2f09320092d2ff338485aa8b5b256b780181ca00a58054fcb97f34505e005d1f",
-      "tamanho": 9741728,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.225/patch_v0.13.225.pck"
-    },
-    {
-      "versao": "0.13.226",
-      "sha256": "f1e69843ed1d8782e2aec9a419f1389ffa30310af6d0501776ae94c2b8c99b2e",
-      "tamanho": 9811060,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.226/patch_v0.13.226.pck"
-    },
-    {
-      "versao": "0.13.227",
-      "sha256": "fe8a4d5fd5511f631e7e896e8c429159d2845875a48534432a2ca2341b85ef59",
-      "tamanho": 56064520,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.227/patch_v0.13.227.pck"
-    },
-    {
-      "versao": "0.13.228",
-      "sha256": "3f99100c85445a8d5f4679273d6be986108a4c5d063f1527324e12176078b9fb",
-      "tamanho": 10180520,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.228/patch_v0.13.228.pck"
-    },
-    {
-      "versao": "0.13.229",
-      "sha256": "da295ff4180dc96a08fd3e46d95e269499a0ec69fce11e99eb18086f6f8d632b",
-      "tamanho": 9892864,
-      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.229/patch_v0.13.229.pck"
-    }
-  ],
-  "ultima": "0.13.229",
-  "elo": true,
-  "notas": "Quartéis desabam quando destruídos + tela de fim de jogo no layout do Dota 2"
+  "arquivos": 1027,
+  "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.230/patch_v0.13.230.pck",
+  "cadeia": [],
+  "ultima": "0.13.230",
+  "elo": false,
+  "notas": "Chaos Meteor do Invoker em 3D"
 }
