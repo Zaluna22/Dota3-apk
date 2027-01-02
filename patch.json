@@ -30,9 +30,15 @@
       "sha256": "73f212057f84575810c48196d1c8946a15d5d07990bc726636bf1155df925fd8",
       "tamanho": 20613176,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.234/patch_v0.13.234.pck"
+    },
+    {
+      "versao": "0.13.235",
+      "sha256": "66e243bfe8ac709a396f272c61500ca35be9e40b3f7d6d42c185de0ee7baf5e1",
+      "tamanho": 15442300,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.235/patch_v0.13.235.pck"
     }
   ],
-  "ultima": "0.13.234",
+  "ultima": "0.13.235",
   "elo": true,
-  "notas": "Lich completo refeito: kit 7.42, Sacrifice, Cetro, Ice Spire no 5º botão, modelo/ícones/sons originais"
+  "notas": "Retratos originais dos 19 heróis: grade com cartão em pé (sem nome), topo da partida e ícones no minimapa"
 }

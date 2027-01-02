@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.234 (Lich completo refeito: kit 7.42, Sacrifice, Cetro, Ice Spire no 5º botão, modelo/ícones/sons originais) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.235 (Retratos originais dos 19 heróis: grade com cartão em pé (sem nome), topo da partida e ícones no minimapa) (baixa sozinha ao abrir o jogo).
