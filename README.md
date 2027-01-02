@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.233 (Invoker: capa com movimento ao andar, tamanho igual ao Dota 2 (ModelScale 0,74), orbes um pouco maiores) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.234 (Lich completo refeito: kit 7.42, Sacrifice, Cetro, Ice Spire no 5º botão, modelo/ícones/sons originais) (baixa sozinha ao abrir o jogo).

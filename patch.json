@@ -24,9 +24,15 @@
       "sha256": "0e3d1dbe9c3beebc5f743cce19933dc4f5af21cd9b7ee6f2d00ec43ca09db31d",
       "tamanho": 10059940,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.233/patch_v0.13.233.pck"
+    },
+    {
+      "versao": "0.13.234",
+      "sha256": "73f212057f84575810c48196d1c8946a15d5d07990bc726636bf1155df925fd8",
+      "tamanho": 20613176,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.234/patch_v0.13.234.pck"
     }
   ],
-  "ultima": "0.13.233",
+  "ultima": "0.13.234",
   "elo": true,
-  "notas": "Invoker: capa com movimento ao andar, tamanho igual ao Dota 2 (ModelScale 0,74), orbes um pouco maiores"
+  "notas": "Lich completo refeito: kit 7.42, Sacrifice, Cetro, Ice Spire no 5º botão, modelo/ícones/sons originais"
 }
