@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.232 (Tela de início volta a ser a floresta (home antiga); grade, HUD e pós-partida v2 mantidos) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.233 (Invoker: capa com movimento ao andar, tamanho igual ao Dota 2 (ModelScale 0,74), orbes um pouco maiores) (baixa sozinha ao abrir o jogo).

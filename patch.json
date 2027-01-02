@@ -18,9 +18,15 @@
       "sha256": "65ced357536c7e95b41a3c651b7159f8e863f9e9ae6a53a2d0f11f3a00f50854",
       "tamanho": 13722552,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.232/patch_v0.13.232.pck"
+    },
+    {
+      "versao": "0.13.233",
+      "sha256": "0e3d1dbe9c3beebc5f743cce19933dc4f5af21cd9b7ee6f2d00ec43ca09db31d",
+      "tamanho": 10059940,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.233/patch_v0.13.233.pck"
     }
   ],
-  "ultima": "0.13.232",
+  "ultima": "0.13.233",
   "elo": true,
-  "notas": "Tela de início volta a ser a floresta (home antiga); grade, HUD e pós-partida v2 mantidos"
+  "notas": "Invoker: capa com movimento ao andar, tamanho igual ao Dota 2 (ModelScale 0,74), orbes um pouco maiores"
 }
