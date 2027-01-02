@@ -42,9 +42,15 @@
       "sha256": "1646e2844e558d434caffc071a42a6574f50437e4c31a6a033f347f2dcb076fd",
       "tamanho": 9483612,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.236/patch_v0.13.236.pck"
+    },
+    {
+      "versao": "0.13.237",
+      "sha256": "5aa70f625efbd4944112801e0b247575e4e9a2e907560fcb601192b25db10382",
+      "tamanho": 9893020,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.237/patch_v0.13.237.pck"
     }
   ],
-  "ultima": "0.13.236",
+  "ultima": "0.13.237",
   "elo": true,
-  "notas": "Lich e Windranger: efeitos sem quadrado preto (texturas com transparência)"
+  "notas": "Desempenho em lutas 5v5 de late: partículas fora da tela pausadas, barras de vida recicladas, creeps do pool sem animação, pools de efeitos limitados"
 }
