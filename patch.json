@@ -6,8 +6,15 @@
   "commit_base": "925536dc",
   "arquivos": 1027,
   "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.230/patch_v0.13.230.pck",
-  "cadeia": [],
-  "ultima": "0.13.230",
-  "elo": false,
-  "notas": "Chaos Meteor do Invoker em 3D"
+  "cadeia": [
+    {
+      "versao": "0.13.231",
+      "sha256": "cbfbaefb895d4926dd7c3397d0e157f51c4aa3bdcedae3f355320c916f10ed43",
+      "tamanho": 14583624,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.231/patch_v0.13.231.pck"
+    }
+  ],
+  "ultima": "0.13.231",
+  "elo": true,
+  "notas": "Orbes do Invoker viram mini sóis com fogo do Batrider na cor de cada orbe + Interface Dota 2 v2 (home, grade, HUD, pós-partida) + texturas do Tornado"
 }
