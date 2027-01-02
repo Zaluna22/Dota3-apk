@@ -12,9 +12,15 @@
       "sha256": "cbfbaefb895d4926dd7c3397d0e157f51c4aa3bdcedae3f355320c916f10ed43",
       "tamanho": 14583624,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.231/patch_v0.13.231.pck"
+    },
+    {
+      "versao": "0.13.232",
+      "sha256": "65ced357536c7e95b41a3c651b7159f8e863f9e9ae6a53a2d0f11f3a00f50854",
+      "tamanho": 13722552,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.232/patch_v0.13.232.pck"
     }
   ],
-  "ultima": "0.13.231",
+  "ultima": "0.13.232",
   "elo": true,
-  "notas": "Orbes do Invoker viram mini sóis com fogo do Batrider na cor de cada orbe + Interface Dota 2 v2 (home, grade, HUD, pós-partida) + texturas do Tornado"
+  "notas": "Tela de início volta a ser a floresta (home antiga); grade, HUD e pós-partida v2 mantidos"
 }

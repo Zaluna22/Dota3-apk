@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.231 (Orbes do Invoker viram mini sóis com fogo do Batrider na cor de cada orbe + Interface Dota 2 v2 (home, grade, HUD, pós-partida) + texturas do Tornado) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.232 (Tela de início volta a ser a floresta (home antiga); grade, HUD e pós-partida v2 mantidos) (baixa sozinha ao abrir o jogo).
