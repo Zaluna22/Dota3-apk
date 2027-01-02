@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.237 (Desempenho em lutas 5v5 de late: partículas fora da tela pausadas, barras de vida recicladas, creeps do pool sem animação, pools de efeitos limitados) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.238 (Phantom Assassin completa: modelo original, poderes, sons e efeitos) (baixa sozinha ao abrir o jogo).
