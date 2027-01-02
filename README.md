@@ -9,4 +9,4 @@ Versão atual: v0.13.192 (Botão Mapa exato (teste) em Opções agora liga o map
 
 
 
-Atualização atual: v0.13.235 (Retratos originais dos 19 heróis: grade com cartão em pé (sem nome), topo da partida e ícones no minimapa) (baixa sozinha ao abrir o jogo).
+Atualização atual: v0.13.236 (Lich e Windranger: efeitos sem quadrado preto (texturas com transparência)) (baixa sozinha ao abrir o jogo).

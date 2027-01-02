@@ -36,9 +36,15 @@
       "sha256": "66e243bfe8ac709a396f272c61500ca35be9e40b3f7d6d42c185de0ee7baf5e1",
       "tamanho": 15442300,
       "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.235/patch_v0.13.235.pck"
+    },
+    {
+      "versao": "0.13.236",
+      "sha256": "1646e2844e558d434caffc071a42a6574f50437e4c31a6a033f347f2dcb076fd",
+      "tamanho": 9483612,
+      "url": "https://github.com/Zaluna22/Dota3-apk/releases/download/v0.13.236/patch_v0.13.236.pck"
     }
   ],
-  "ultima": "0.13.235",
+  "ultima": "0.13.236",
   "elo": true,
-  "notas": "Retratos originais dos 19 heróis: grade com cartão em pé (sem nome), topo da partida e ícones no minimapa"
+  "notas": "Lich e Windranger: efeitos sem quadrado preto (texturas com transparência)"
 }
